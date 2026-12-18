@@ -1,0 +1,33 @@
+Lico Water Sort Privacy Policy
+Effective: December 18, 2026
+Developer: LinhTH
+
+About this policy
+LinhTH develops Lico Water Sort, listed on Google Play as "Lico Water Sort: Color Puzzle". This policy explains how the Android game handles information. Contact: thlinh.com@gmail.com. Effective date: December 18, 2026.
+
+Information handled by the game
+The game does not ask you to create an account. It uses Google Analytics for Firebase to understand app usage and improve puzzles, Google AdMob to display advertisements (banner, interstitial, and optional rewarded video ads), and Google Play Billing to process optional in-app purchases. These Google services may collect and process device or other identifiers (such as the Android Advertising ID and app-instance identifiers), app interactions, diagnostics, approximate location derived from network information, and purchase history/entitlements for in-app items. Custom gameplay events include level, campaign or daily mode, move count, completion, hint and extra-bottle usage, restarts and undo actions. The game does not request access to contacts, precise location, photos, microphone or camera, and does not operate developer-owned game servers.
+
+Advertising and In-App Purchases
+We use Google AdMob to serve ads. AdMob and its ad partners may use the Advertising ID and device information to deliver ads, measure performance, and prevent fraud. You can reset or limit ad personalization in your Android device settings (Settings > Google > Ads), or remove banner and interstitial ads permanently via in-app purchase. Optional in-app purchases (such as Remove Ads, Starter Pack, VIP Full Unlock, and Coin Packs) are processed securely by Google Play Billing. LinhTH does not receive or store your credit card or banking details; Google Play provides purchase confirmation tokens so the game can unlock your items and restore previous purchases.
+
+Local game saves and preferences
+The game stores your current puzzle, bottle contents, move and undo history, level progress, records, stars, coins, win streak, daily-puzzle and daily-bonus status, unlocked themes, bottle styles, purchased entitlements and settings in its private storage on your device. Android backup or device-transfer services may copy app data according to your device settings and the service provider's own policies. LinhTH does not operate or have access to those backups.
+
+Permissions, audio and network access
+The app uses the Android vibration permission for optional haptic feedback. You can turn haptics, sound effects and background music off in Settings. The app requests Internet access for Analytics, Google AdMob ads, and Google Play Billing. Puzzles, music and the built-in privacy policy continue to work offline.
+
+If you contact support
+If you choose to email thlinh.com@gmail.com, we receive the email address, message and any attachments you send. We use that information to answer your request and resolve support issues, not for advertising. Do not include sensitive personal information unless it is necessary for your request. We retain support correspondence only as needed to handle the issue or meet applicable legal obligations.
+
+Sharing and platform services
+The game does not sell personal information directly, though third-party advertising SDKs (Google AdMob) may share device identifiers and ad interaction data with ad partners for advertising, analytics, and fraud prevention. See Google's Privacy Policy (https://policies.google.com/privacy), Firebase Privacy (https://firebase.google.com/support/privacy), and Google AdMob/Play policies for details. Google Play, Android and your device manufacturer may separately process installation, billing, diagnostics, backup or device-service information under their own policies.
+
+Retention and deletion
+Local game records remain on the device until you clear app storage or uninstall the game, subject to Android backup and restore behavior. To remove local records, open Android Settings > Apps > Lico Water Sort > Storage > Clear storage. The game has no account to delete. Non-consumable in-app purchases (such as Remove Ads or VIP) can be restored anytime using the "Restore Purchases" button in the in-game Shop when signed into the same Google Play account. To ask us to delete support correspondence, email thlinh.com@gmail.com.
+
+Children's privacy
+The game has no account system, chat, or feature designed to request children's personal information. A parent or guardian who believes a child has sent personal information to support can contact thlinh.com@gmail.com to request deletion.
+
+Changes and contact
+If the game's information practices change, we will update this policy and its effective date. Developer: LinhTH. Support and privacy contact: thlinh.com@gmail.com.
